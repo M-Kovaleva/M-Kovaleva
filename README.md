@@ -1,6 +1,6 @@
 ## Hi 👋, I'm Marina
 
-I'm a student at NOROFF School of Technology, specializing in Front-End Development. I
+I'm a student at NOROFF School of Technology, specializing in Front-End Development.
 
 🔭 I'm passionate about technology, education, and social impact
   
