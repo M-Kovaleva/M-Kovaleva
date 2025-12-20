@@ -6,7 +6,7 @@ I'm a student at NOROFF School of Technology, specializing in Front-End Developm
   
 🎓 Education Focus: my primary goal is mastering the modern front-end stack, with a strong focus on JavaScript, UI/UX Design and having fun with it!
 
-[🔗 Check out my portfolio](https://m-kovaleva.github.io/marina-kovaleva-portfolio/)
+🔗 [Check out my portfolio](https://m-kovaleva.github.io/marina-kovaleva-portfolio/)
   
 👯 Ready to collaborate: I'm actively seeking opportunities for hands-on experience, including internships, volunteer work, or open-source contributions. Let's build something together!
   
