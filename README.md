@@ -6,7 +6,7 @@ I'm a student at NOROFF School of Technology, specializing in Front-End Developm
   
 🎓 Education Focus: my primary goal is mastering the modern front-end stack, with a strong focus on JavaScript, UI/UX Design and having fun with it!
 
-[🔗 Check out my portfolio](https://www.figma.com/design/fZJaCBipwON3ZDBCVvoG2G/SP1_Marina-Kovaleva?node-id=0-1&p=f&t=22VRy0FiKjjhJuRX-0)
+[🔗 Check out my portfolio](https://m-kovaleva.github.io/marina-kovaleva-portfolio/)
   
 👯 Ready to collaborate: I'm actively seeking opportunities for hands-on experience, including internships, volunteer work, or open-source contributions. Let's build something together!
   
@@ -26,7 +26,7 @@ I'm a student at NOROFF School of Technology, specializing in Front-End Developm
 
 📫 Contact
   - Email: owlet.savvina@gmail.com
-  - [LinkedIn](linkedin.com/in/marina-kovaleva-a6504519b)
+  - [LinkedIn](https://www.linkedin.com/in/marina-kovaleva-a6504519b/)
   - [Behance](https://www.behance.net/owlet-savvina)
 
 🎨 Fun fact: In my free time, I am an artist and illustrator working exclusively with volunteer organizations 
